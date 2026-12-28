@@ -1,0 +1,210 @@
+# Köpür — Learn a Turkic language through one you know
+
+Know one Turkic language? Start understanding another one: shared roots, sound rules, phrases and dialogues. Any pair of 20 languages, plus Common Turkic.
+
+**[kopur.app](https://kopur.app/)** · **[App Store](https://apps.apple.com/app/id6844872138)** · **[Download for Android (APK)](https://github.com/kopurapp/kopur.app/releases/latest/download/kopur.apk)** · [About](https://kopur.app/get/)
+
+[Türkçe](readme/README.tr.md) · [Azərbaycanca](readme/README.az.md) · [Türkmençe](readme/README.tk.md) · [Gagauzça](readme/README.gag.md) · [Qırımtatarca](readme/README.crh.md) · [Қазақша](readme/README.kk.md) · [Qaraqalpaqsha](readme/README.kaa.md) · [Ногайша](readme/README.nog.md) · [Къарачай-малкъар](readme/README.krc.md) · [Къумукъ](readme/README.kum.md) · [Кыргызча](readme/README.ky.md) · [Татарча](readme/README.tt.md) · [Башҡортса](readme/README.ba.md) · [Oʻzbekcha](readme/README.uz.md) · [Uyghurche](readme/README.ug.md) · [Саха тыла](readme/README.sah.md) · [Тыва дыл](readme/README.tyv.md) · [Алтай тил](readme/README.alt.md) · [Хакас тілі](readme/README.kjh.md) · [Чӑвашла](readme/README.cv.md) · [Русский](readme/README.ru.md) · [English](README.md)
+
+## Language comparison guides
+
+- [How similar are Kazakh and Turkish?](https://kopur.app/en/kk-tr/) — Compare Kazakh and Turkish basic words, sound patterns and first phrases. Learn where to start with Turkish if you speak Kazakh.
+- [How similar are Tatar and Turkish?](https://kopur.app/en/tr-tt/) — Learn what Tatar and Turkish share, from familiar roots to vowel patterns and your first phrases in Turkish.
+- [How similar are Kazakh and Tatar?](https://kopur.app/en/kk-tt/) — Compare Kazakh and Tatar words and short phrases, including a recurring correspondence between Tatar ш and Kazakh с.
+
+## How similar are the Turkic languages?
+
+- [Kazakh — Karakalpak](https://kopur.app/en/kaa-kk/): 77% at once · 90% with rules
+- [Turkish — Gagauz](https://kopur.app/en/gag-tr/): 73% at once · 86% with rules
+- [Uzbek — Uyghur](https://kopur.app/en/ug-uz/): 70% at once · 84% with rules
+- [Karakalpak — Nogai](https://kopur.app/en/kaa-nog/): 65% at once · 91% with rules
+- [Karachay-Balkar — Kyrgyz](https://kopur.app/en/krc-ky/): 65% at once · 82% with rules
+- [Turkish — Crimean Tatar](https://kopur.app/en/crh-tr/): 65% at once · 81% with rules
+- [Nogai — Kumyk](https://kopur.app/en/kum-nog/): 64% at once · 88% with rules
+- [Kumyk — Tatar](https://kopur.app/en/kum-tt/): 64% at once · 83% with rules
+- [Kyrgyz — Altai](https://kopur.app/en/alt-ky/): 63% at once · 82% with rules
+- [Kazakh — Nogai](https://kopur.app/en/kk-nog/): 62% at once · 86% with rules
+- [Nogai — Tatar](https://kopur.app/en/nog-tt/): 62% at once · 84% with rules
+- [Kyrgyz — Tatar](https://kopur.app/en/ky-tt/): 61% at once · 84% with rules
+- [Karachay-Balkar — Tatar](https://kopur.app/en/krc-tt/): 61% at once · 81% with rules
+- [Gagauz — Crimean Tatar](https://kopur.app/en/crh-gag/): 60% at once · 82% with rules
+- [Karachay-Balkar — Altai](https://kopur.app/en/alt-krc/): 60% at once · 82% with rules
+- [Crimean Tatar — Tatar](https://kopur.app/en/crh-tt/): 60% at once · 77% with rules
+- [Tatar — Bashkir](https://kopur.app/en/ba-tt/): 59% at once · 96% with rules
+- [Tatar — Uzbek](https://kopur.app/en/tt-uz/): 59% at once · 82% with rules
+- [Crimean Tatar — Kumyk](https://kopur.app/en/crh-kum/): 59% at once · 80% with rules
+- [Crimean Tatar — Uzbek](https://kopur.app/en/crh-uz/): 58% at once · 75% with rules
+- [Karachay-Balkar — Kumyk](https://kopur.app/en/krc-kum/): 57% at once · 89% with rules
+- [Turkish — Azerbaijani](https://kopur.app/en/az-tr/): 57% at once · 80% with rules
+- [Kazakh — Kyrgyz](https://kopur.app/en/kk-ky/): 56% at once · 89% with rules
+- [Nogai — Kyrgyz](https://kopur.app/en/ky-nog/): 54% at once · 85% with rules
+- [Azerbaijani — Gagauz](https://kopur.app/en/az-gag/): 54% at once · 82% with rules
+- [Karakalpak — Kyrgyz](https://kopur.app/en/kaa-ky/): 53% at once · 89% with rules
+- [Nogai — Karachay-Balkar](https://kopur.app/en/krc-nog/): 53% at once · 85% with rules
+- [Kazakh — Tatar](https://kopur.app/en/kk-tt/): 53% at once · 84% with rules
+- [Crimean Tatar — Nogai](https://kopur.app/en/crh-nog/): 53% at once · 78% with rules
+- [Tatar — Uyghur](https://kopur.app/en/tt-ug/): 53% at once · 76% with rules
+- [Crimean Tatar — Uyghur](https://kopur.app/en/crh-ug/): 53% at once · 72% with rules
+- [Kumyk — Kyrgyz](https://kopur.app/en/kum-ky/): 52% at once · 81% with rules
+- [Kyrgyz — Uyghur](https://kopur.app/en/ky-ug/): 52% at once · 78% with rules
+- [Tatar — Altai](https://kopur.app/en/alt-tt/): 52% at once · 78% with rules
+- [Kumyk — Uzbek](https://kopur.app/en/kum-uz/): 52% at once · 77% with rules
+- [Karakalpak — Tatar](https://kopur.app/en/kaa-tt/): 51% at once · 86% with rules
+- [Kumyk — Bashkir](https://kopur.app/en/ba-kum/): 51% at once · 78% with rules
+- [Azerbaijani — Crimean Tatar](https://kopur.app/en/az-crh/): 50% at once · 80% with rules
+- [Kyrgyz — Uzbek](https://kopur.app/en/ky-uz/): 50% at once · 80% with rules
+- [Nogai — Bashkir](https://kopur.app/en/ba-nog/): 49% at once · 81% with rules
+- [Kumyk — Uyghur](https://kopur.app/en/kum-ug/): 49% at once · 75% with rules
+- [Gagauz — Kumyk](https://kopur.app/en/gag-kum/): 49% at once · 73% with rules
+- [Crimean Tatar — Karachay-Balkar](https://kopur.app/en/crh-krc/): 48% at once · 76% with rules
+- [Crimean Tatar — Kyrgyz](https://kopur.app/en/crh-ky/): 48% at once · 73% with rules
+- [Karakalpak — Karachay-Balkar](https://kopur.app/en/kaa-krc/): 47% at once · 82% with rules
+- [Nogai — Uzbek](https://kopur.app/en/nog-uz/): 47% at once · 79% with rules
+- [Kazakh — Karachay-Balkar](https://kopur.app/en/kk-krc/): 47% at once · 76% with rules
+- [Karachay-Balkar — Uzbek](https://kopur.app/en/krc-uz/): 46% at once · 74% with rules
+- [Bashkir — Uzbek](https://kopur.app/en/ba-uz/): 46% at once · 73% with rules
+- [Nogai — Altai](https://kopur.app/en/alt-nog/): 45% at once · 81% with rules
+- [Kumyk — Altai](https://kopur.app/en/alt-kum/): 45% at once · 76% with rules
+- [Nogai — Uyghur](https://kopur.app/en/nog-ug/): 45% at once · 75% with rules
+- [Gagauz — Tatar](https://kopur.app/en/gag-tt/): 45% at once · 67% with rules
+- [Karakalpak — Kumyk](https://kopur.app/en/kaa-kum/): 44% at once · 83% with rules
+- [Kyrgyz — Bashkir](https://kopur.app/en/ba-ky/): 44% at once · 76% with rules
+- [Crimean Tatar — Bashkir](https://kopur.app/en/ba-crh/): 44% at once · 71% with rules
+- [Karachay-Balkar — Uyghur](https://kopur.app/en/krc-ug/): 44% at once · 71% with rules
+- [Turkish — Kumyk](https://kopur.app/en/kum-tr/): 44% at once · 67% with rules
+- [Karakalpak — Uzbek](https://kopur.app/en/kaa-uz/): 43% at once · 83% with rules
+- [Turkmen — Kumyk](https://kopur.app/en/kum-tk/): 43% at once · 74% with rules
+- [Karachay-Balkar — Bashkir](https://kopur.app/en/ba-krc/): 43% at once · 74% with rules
+- [Karakalpak — Altai](https://kopur.app/en/alt-kaa/): 42% at once · 78% with rules
+- [Karakalpak — Bashkir](https://kopur.app/en/ba-kaa/): 41% at once · 81% with rules
+- [Kazakh — Kumyk](https://kopur.app/en/kk-kum/): 41% at once · 79% with rules
+- [Gagauz — Karachay-Balkar](https://kopur.app/en/gag-krc/): 41% at once · 75% with rules
+- [Turkish — Turkmen](https://kopur.app/en/tk-tr/): 41% at once · 71% with rules
+- [Uzbek — Altai](https://kopur.app/en/alt-uz/): 41% at once · 68% with rules
+- [Turkish — Tatar](https://kopur.app/en/tr-tt/): 41% at once · 67% with rules
+- [Karakalpak — Uyghur](https://kopur.app/en/kaa-ug/): 40% at once · 79% with rules
+- [Kazakh — Altai](https://kopur.app/en/alt-kk/): 40% at once · 75% with rules
+- [Turkmen — Crimean Tatar](https://kopur.app/en/crh-tk/): 40% at once · 73% with rules
+- [Bashkir — Altai](https://kopur.app/en/alt-ba/): 40% at once · 71% with rules
+- [Crimean Tatar — Altai](https://kopur.app/en/alt-crh/): 40% at once · 68% with rules
+- [Uyghur — Altai](https://kopur.app/en/alt-ug/): 40% at once · 66% with rules
+- [Turkish — Uzbek](https://kopur.app/en/tr-uz/): 40% at once · 65% with rules
+- [Bashkir — Uyghur](https://kopur.app/en/ba-ug/): 40% at once · 65% with rules
+- [Crimean Tatar — Karakalpak](https://kopur.app/en/crh-kaa/): 39% at once · 78% with rules
+- [Kazakh — Bashkir](https://kopur.app/en/ba-kk/): 39% at once · 78% with rules
+- [Kazakh — Uzbek](https://kopur.app/en/kk-uz/): 39% at once · 77% with rules
+- [Gagauz — Nogai](https://kopur.app/en/gag-nog/): 39% at once · 72% with rules
+- [Turkmen — Gagauz](https://kopur.app/en/gag-tk/): 39% at once · 70% with rules
+- [Gagauz — Uzbek](https://kopur.app/en/gag-uz/): 39% at once · 65% with rules
+- [Azerbaijani — Turkmen](https://kopur.app/en/az-tk/): 38% at once · 79% with rules
+- [Azerbaijani — Kumyk](https://kopur.app/en/az-kum/): 38% at once · 75% with rules
+- [Azerbaijani — Uzbek](https://kopur.app/en/az-uz/): 38% at once · 67% with rules
+- [Turkish — Uyghur](https://kopur.app/en/tr-ug/): 38% at once · 64% with rules
+- [Altai — Khakas](https://kopur.app/en/alt-kjh/): 37% at once · 82% with rules
+- [Turkmen — Tatar](https://kopur.app/en/tk-tt/): 37% at once · 74% with rules
+- [Crimean Tatar — Kazakh](https://kopur.app/en/crh-kk/): 37% at once · 74% with rules
+- [Kazakh — Uyghur](https://kopur.app/en/kk-ug/): 37% at once · 74% with rules
+- [Turkmen — Uyghur](https://kopur.app/en/tk-ug/): 37% at once · 72% with rules
+- [Turkmen — Uzbek](https://kopur.app/en/tk-uz/): 37% at once · 71% with rules
+- [Gagauz — Kyrgyz](https://kopur.app/en/gag-ky/): 37% at once · 67% with rules
+- [Azerbaijani — Tatar](https://kopur.app/en/az-tt/): 36% at once · 70% with rules
+- [Gagauz — Uyghur](https://kopur.app/en/gag-ug/): 36% at once · 63% with rules
+- [Tuvan — Altai](https://kopur.app/en/alt-tyv/): 35% at once · 67% with rules
+- [Azerbaijani — Uyghur](https://kopur.app/en/az-ug/): 34% at once · 72% with rules
+- [Gagauz — Bashkir](https://kopur.app/en/ba-gag/): 34% at once · 59% with rules
+- [Turkish — Nogai](https://kopur.app/en/nog-tr/): 33% at once · 70% with rules
+- [Karachay-Balkar — Khakas](https://kopur.app/en/kjh-krc/): 32% at once · 83% with rules
+- [Turkmen — Kyrgyz](https://kopur.app/en/ky-tk/): 32% at once · 74% with rules
+- [Tuvan — Khakas](https://kopur.app/en/kjh-tyv/): 32% at once · 74% with rules
+- [Turkish — Karachay-Balkar](https://kopur.app/en/krc-tr/): 32% at once · 66% with rules
+- [Turkish — Kyrgyz](https://kopur.app/en/ky-tr/): 32% at once · 64% with rules
+- [Azerbaijani — Karachay-Balkar](https://kopur.app/en/az-krc/): 31% at once · 73% with rules
+- [Turkmen — Nogai](https://kopur.app/en/nog-tk/): 31% at once · 73% with rules
+- [Gagauz — Altai](https://kopur.app/en/alt-gag/): 31% at once · 60% with rules
+- [Nogai — Khakas](https://kopur.app/en/kjh-nog/): 30% at once · 76% with rules
+- [Gagauz — Karakalpak](https://kopur.app/en/gag-kaa/): 30% at once · 71% with rules
+- [Turkish — Bashkir](https://kopur.app/en/ba-tr/): 30% at once · 58% with rules
+- [Turkmen — Karachay-Balkar](https://kopur.app/en/krc-tk/): 29% at once · 74% with rules
+- [Turkmen — Bashkir](https://kopur.app/en/ba-tk/): 29% at once · 65% with rules
+- [Karachay-Balkar — Tuvan](https://kopur.app/en/krc-tyv/): 29% at once · 62% with rules
+- [Turkmen — Karakalpak](https://kopur.app/en/kaa-tk/): 28% at once · 79% with rules
+- [Azerbaijani — Nogai](https://kopur.app/en/az-nog/): 28% at once · 72% with rules
+- [Tatar — Khakas](https://kopur.app/en/kjh-tt/): 28% at once · 70% with rules
+- [Azerbaijani — Kyrgyz](https://kopur.app/en/az-ky/): 28% at once · 67% with rules
+- [Kumyk — Tuvan](https://kopur.app/en/kum-tyv/): 28% at once · 59% with rules
+- [Kyrgyz — Tuvan](https://kopur.app/en/ky-tyv/): 28% at once · 59% with rules
+- [Tatar — Tuvan](https://kopur.app/en/tt-tyv/): 28% at once · 56% with rules
+- [Kumyk — Khakas](https://kopur.app/en/kjh-kum/): 27% at once · 73% with rules
+- [Gagauz — Kazakh](https://kopur.app/en/gag-kk/): 27% at once · 67% with rules
+- [Nogai — Tuvan](https://kopur.app/en/nog-tyv/): 27% at once · 60% with rules
+- [Kazakh — Khakas](https://kopur.app/en/kjh-kk/): 26% at once · 74% with rules
+- [Kyrgyz — Khakas](https://kopur.app/en/kjh-ky/): 26% at once · 74% with rules
+- [Azerbaijani — Bashkir](https://kopur.app/en/az-ba/): 26% at once · 61% with rules
+- [Karakalpak — Khakas](https://kopur.app/en/kaa-kjh/): 25% at once · 76% with rules
+- [Turkish — Karakalpak](https://kopur.app/en/kaa-tr/): 25% at once · 68% with rules
+- [Bashkir — Khakas](https://kopur.app/en/ba-kjh/): 25% at once · 66% with rules
+- [Turkmen — Altai](https://kopur.app/en/alt-tk/): 25% at once · 64% with rules
+- [Turkish — Altai](https://kopur.app/en/alt-tr/): 25% at once · 58% with rules
+- [Turkish — Kazakh](https://kopur.app/en/kk-tr/): 24% at once · 67% with rules
+- [Azerbaijani — Altai](https://kopur.app/en/alt-az/): 24% at once · 61% with rules
+- [Bashkir — Tuvan](https://kopur.app/en/ba-tyv/): 24% at once · 52% with rules
+- [Yakut — Khakas](https://kopur.app/en/kjh-sah/): 24% at once · 52% with rules
+- [Turkmen — Kazakh](https://kopur.app/en/kk-tk/): 23% at once · 73% with rules
+- [Azerbaijani — Karakalpak](https://kopur.app/en/az-kaa/): 23% at once · 71% with rules
+- [Kazakh — Tuvan](https://kopur.app/en/kk-tyv/): 23% at once · 57% with rules
+- [Gagauz — Tuvan](https://kopur.app/en/gag-tyv/): 23% at once · 51% with rules
+- [Crimean Tatar — Tuvan](https://kopur.app/en/crh-tyv/): 23% at once · 51% with rules
+- [Yakut — Altai](https://kopur.app/en/alt-sah/): 22% at once · 43% with rules
+- [Azerbaijani — Kazakh](https://kopur.app/en/az-kk/): 21% at once · 67% with rules
+- [Uzbek — Khakas](https://kopur.app/en/kjh-uz/): 21% at once · 61% with rules
+- [Uyghur — Khakas](https://kopur.app/en/kjh-ug/): 21% at once · 61% with rules
+- [Uzbek — Tuvan](https://kopur.app/en/tyv-uz/): 21% at once · 50% with rules
+- [Nogai — Yakut](https://kopur.app/en/nog-sah/): 21% at once · 41% with rules
+- [Crimean Tatar — Khakas](https://kopur.app/en/crh-kjh/): 20% at once · 71% with rules
+- [Gagauz — Khakas](https://kopur.app/en/gag-kjh/): 20% at once · 64% with rules
+- [Karakalpak — Tuvan](https://kopur.app/en/kaa-tyv/): 20% at once · 58% with rules
+- [Uyghur — Tuvan](https://kopur.app/en/tyv-ug/): 20% at once · 49% with rules
+- [Azerbaijani — Tuvan](https://kopur.app/en/az-tyv/): 19% at once · 48% with rules
+- [Turkmen — Khakas](https://kopur.app/en/kjh-tk/): 18% at once · 66% with rules
+- [Turkmen — Tuvan](https://kopur.app/en/tk-tyv/): 18% at once · 51% with rules
+- [Karachay-Balkar — Yakut](https://kopur.app/en/krc-sah/): 18% at once · 41% with rules
+- [Karakalpak — Yakut](https://kopur.app/en/kaa-sah/): 18% at once · 40% with rules
+- [Kumyk — Yakut](https://kopur.app/en/kum-sah/): 18% at once · 40% with rules
+- [Kyrgyz — Yakut](https://kopur.app/en/ky-sah/): 18% at once · 39% with rules
+- [Khakas — Chuvash](https://kopur.app/en/cv-kjh/): 18% at once · 38% with rules
+- [Kazakh — Yakut](https://kopur.app/en/kk-sah/): 18% at once · 36% with rules
+- [Bashkir — Yakut](https://kopur.app/en/ba-sah/): 18% at once · 34% with rules
+- [Tatar — Yakut](https://kopur.app/en/sah-tt/): 18% at once · 32% with rules
+- [Turkish — Tuvan](https://kopur.app/en/tr-tyv/): 17% at once · 46% with rules
+- [Yakut — Tuvan](https://kopur.app/en/sah-tyv/): 17% at once · 43% with rules
+- [Karachay-Balkar — Chuvash](https://kopur.app/en/cv-krc/): 16% at once · 34% with rules
+- [Nogai — Chuvash](https://kopur.app/en/cv-nog/): 15% at once · 36% with rules
+- [Crimean Tatar — Yakut](https://kopur.app/en/crh-sah/): 15% at once · 35% with rules
+- [Uzbek — Yakut](https://kopur.app/en/sah-uz/): 15% at once · 31% with rules
+- [Azerbaijani — Khakas](https://kopur.app/en/az-kjh/): 14% at once · 62% with rules
+- [Tatar — Chuvash](https://kopur.app/en/cv-tt/): 14% at once · 35% with rules
+- [Kumyk — Chuvash](https://kopur.app/en/cv-kum/): 14% at once · 34% with rules
+- [Uyghur — Yakut](https://kopur.app/en/sah-ug/): 14% at once · 34% with rules
+- [Altai — Chuvash](https://kopur.app/en/alt-cv/): 14% at once · 29% with rules
+- [Gagauz — Yakut](https://kopur.app/en/gag-sah/): 12% at once · 39% with rules
+- [Bashkir — Chuvash](https://kopur.app/en/ba-cv/): 12% at once · 31% with rules
+- [Turkish — Khakas](https://kopur.app/en/kjh-tr/): 11% at once · 60% with rules
+- [Turkmen — Yakut](https://kopur.app/en/sah-tk/): 11% at once · 33% with rules
+- [Crimean Tatar — Chuvash](https://kopur.app/en/crh-cv/): 11% at once · 32% with rules
+- [Karakalpak — Chuvash](https://kopur.app/en/cv-kaa/): 11% at once · 30% with rules
+- [Kyrgyz — Chuvash](https://kopur.app/en/cv-ky/): 11% at once · 28% with rules
+- [Gagauz — Chuvash](https://kopur.app/en/cv-gag/): 10% at once · 32% with rules
+- [Azerbaijani — Yakut](https://kopur.app/en/az-sah/): 10% at once · 31% with rules
+- [Turkish — Yakut](https://kopur.app/en/sah-tr/): 9% at once · 34% with rules
+- [Kazakh — Chuvash](https://kopur.app/en/cv-kk/): 9% at once · 29% with rules
+- [Tuvan — Chuvash](https://kopur.app/en/cv-tyv/): 9% at once · 23% with rules
+- [Yakut — Chuvash](https://kopur.app/en/cv-sah/): 9% at once · 21% with rules
+- [Uzbek — Chuvash](https://kopur.app/en/cv-uz/): 8% at once · 28% with rules
+- [Azerbaijani — Chuvash](https://kopur.app/en/az-cv/): 8% at once · 27% with rules
+- [Turkmen — Chuvash](https://kopur.app/en/cv-tk/): 8% at once · 27% with rules
+- [Uyghur — Chuvash](https://kopur.app/en/cv-ug/): 8% at once · 27% with rules
+- [Turkish — Chuvash](https://kopur.app/en/cv-tr/): 6% at once · 27% with rules
+
+Our other app: [Slovomost](https://slovomost.app/) · Slavic languages are closer than you think
+
+[Support](https://kopur.app/support/) · [Privacy](https://kopur.app/privacy/)
